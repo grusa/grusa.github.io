@@ -17,9 +17,6 @@
     </style>
 </head>
 <body>
-<div class="upl">
-    <p><img src="../image/20180110_123512.jpg" align="left" height="100%">Sergey Grushin <br>Android developer</p>
-</div>
 <div class="upc">
 </div>
 <div class="upr">
@@ -37,31 +34,6 @@
     <b>ANDROID, KOTLIN </b></br></br>
     jetpack, java, html, css, js, Oracle, PostgreSQL
     <h1><a name="experience">Experience</a></h1>
-    
-    <b>Android Developer(freelance)</b></br>
-
-    <a href="https://github.com/grusa/racetrack" class="href1">KOTLIN example - GoYoga app</a></br>
-    <a href="https://github.com/grusa/pili" class="href1">JAVA example - Pili app</a></br>
-    <a href="https://play.google.com/store/apps/details?id=earth.sochi.pili" 
-    class="href1">Pili on Google play</a></br>
-    <br><br>
-
-    <b>2016-2017 </b>
-    <b><a href="http://www.fors.ru/">FORS Development Center</a></b><br>
-    as project manager<br>
-    was responsible for project "Planing and controlling works on road's infrastructure"
-    in Government of Moscow region<br><br>
-    <b>2005-2016 </b>
-    <b><a href="https://www.gazprombank.ru/">GAZPROMBANK</a></b><br>
-    as Project manager was responsible for :</br>
-    Implementation accounting system for internal operations;<br>
-    implementation core bank billing system (CFT);<br>
-    implementation system «Inquiry message exchange» for SWIFT;<br>
-    implementation archive system for accounting bank documents;<br>
-    implementation pilot CRM (SalesLogic).
-    <br>
-    <h1><a name="education">Education</a></h1>
-    <strong>Bauman MOSCOW STATE TECHNICAL UNIVERSITY</strong><br />
 </div>
 </body>
 </html>
