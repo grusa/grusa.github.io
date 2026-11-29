@@ -5,6 +5,6 @@
 **Tel: +79166718311**
 
 ## Features
-*<a name="skills">Technical skills</a>
-    ANDROID, KOTLIN
-    jetpack, java, html, css, js, Oracle, PostgreSQL*
+Technical skills
+   ANDROID, KOTLIN
+   jetpack, java, html, css, js, Oracle, PostgreSQL
