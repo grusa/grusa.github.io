@@ -21,7 +21,6 @@
 </div>
 <div class="upr">
     <p>Mail:sgrushin70@gmail.com</p>
-    <p>Skype: sergeygrus</p>
     <p>Tel: +79166718311</p>
 </div>
 <div class="left">
