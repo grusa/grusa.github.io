@@ -7,4 +7,4 @@ Sergey Grushin
 
 
    ANDROID, KOTLIN
-   jetpack, java, html, css, js, Oracle, PostgreSQL
+   jetpack, java, html, css, js, PostgreSQL
